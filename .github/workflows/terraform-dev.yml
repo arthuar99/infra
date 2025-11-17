@@ -110,7 +110,7 @@ jobs:
         run: terraform apply -auto-approve tfplan
 
       - name: Upload Terraform Plan
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         if: steps.plan.outcome == 'success'
         with:
           name: terraform-plan-${{ env.ENVIRONMENT }}
